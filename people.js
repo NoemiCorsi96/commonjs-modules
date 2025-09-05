@@ -13,6 +13,6 @@ import names from "./names.js"
 const person= names('Noemi', 'Corsi');
 console.log(person);
 
-import names from "./hobbies.js"
+import hobby from "./hobbies.js"
 const hobbies= hobby('nuoto', 'lettura', 'film');
 console.log(hobbies);

@@ -3,7 +3,7 @@ La funzione dovrebbe restituire  un array di stringhe contenenti gli hobby.
 Esporta la funzione dal file.*/
 
 function hobby(hobbyOne, hobbyTwo, hobbyThree) {
-    return ['hobbyOne', 'HobbyTwo', 'hobbyThree']
+    return [hobbyOne, hobbyTwo, hobbyThree]
 }
 
 //export con Commonjs
